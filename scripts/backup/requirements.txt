@@ -1,0 +1,2 @@
+# Nenhuma dependência externa via pip é necessária para o modelo base.
+# Todos os módulos utilizados fazem parte da biblioteca padrão do Python 3.
