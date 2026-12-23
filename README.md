@@ -10,16 +10,22 @@ Permissões: scripts administrativos devem ser editáveis apenas por administrad
 Agendamento: use systemd timers ou cron. Em servidores, timers do systemd costumam facilitar o controle de execução e logs.
 
 TODO:
-- [x] Backup (em teste)
-- [ ] Restore
-- [ ] Testes
-- [ ] Funções específicas do server
-- [ ] Monitoramento
-- [ ] Atualizações de segurança
-- [x] Gestão de logs (em teste)
 
+- [x] Backup (em teste)  
+- [ ] Restore  
+- [ ] Testes  
+- [ ] Funções específicas do server  
+- [ ] Monitoramento  
+- [ ] Atualizações de segurança  
+- [x] Gestão de logs (em teste)  
+ 
 
-## Backups: criar cópias, verificar se foram geradas e testar restaurações. 
+## Backups Arquivos Comuns:
+
+ - [x] criar cópia 
+ - [ ] verificar se foram gerados arquivos
+ - [ ] testar restaurações
+  
 ```bash
 #!/usr/bin/env bash
 set -Eeuo pipefail
